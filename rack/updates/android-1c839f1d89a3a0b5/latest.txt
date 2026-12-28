@@ -1,0 +1,8 @@
+rocx update 1
+app io.github.rocsolid.rack
+host android-1c839f1d89a3a0b5
+number 1798326431
+version 1.0.1
+file b331ca7e2eefb02ad7f4123b91ceeee0fa8f9e9c7848edfcd56a9d7f8657e45e 1130268 app.wasm
+file 52d5a1a1f6041dba37e56e3bcdc2301fcedd9190ca305148ab40b77e0262d257 40601 styles-292c559036a3da01.css.rcss
+signed b611a0a38b0f05774c57570cec282bb0be04cb012137c92c5dd5929a5b8d34bf3f3f84d68dae890e90b3e119bc0fb706fffff14f796a8c72cbc2b9c8cd649906
